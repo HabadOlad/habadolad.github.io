@@ -113,19 +113,39 @@ body {
   background: transparent;
   text-align: center;
   transform: scale(0.75);
-  /* Scale font based on screen width: 1.5vw shrinks on smaller screens */
   font-size: clamp(8px, 1.5vw, 18px);
-
-  /* Ensure it doesn't force horizontal scroll */
   max-width: 100%;
   overflow-x: hidden;
-  white-space: pre; /* Preserves ASCII spacing */
+  white-space: pre;
 
-  /* Authentic 1980s Amber Monitor Colors */
-  color: var(--colour-ambercrt);
+  /* Explicit starting color */
+  color: #ffb000;
 
-  /* Optional: Give it a very subtle text glow like an old CRT monitor */
-  text-shadow: 0 0 4px rgba(255, 176, 0, 0.7);
+  /* Stronger glow that overrides #terminal's white text-shadow */
+  text-shadow: 0 0 2px currentColor,
+    0 0 6px color-mix(in srgb, currentColor 70%, transparent);
+
+  /* 6s duration temporarily so you can immediately verify it works */
+  animation: crt-color-shift 15s infinite ease-in-out;
+}
+
+@keyframes crt-color-shift {
+  0%,
+  100% {
+    color: #ffb000; /* Classic Amber */
+  }
+  20% {
+    color: #e0e8f0; /* Cool P4 White/Blueish Phosphor */
+  }
+  40% {
+    color: #14f53c; /* Classic P1 Terminal Green */
+  }
+  60% {
+    color: #94b4e8; /* IBM / Soft Ice Blue */
+  }
+  80% {
+    color: #ffff00; /* High-Intensity Yellow */
+  }
 }
 
 h1 {
