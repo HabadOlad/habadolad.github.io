@@ -217,10 +217,20 @@ a {
   color: var(--colour-ambercrt);
 }
 
+/* Hide stacked mobile ASCII art on desktop */
+.welcome-art-mobile {
+  display: none;
+}
+
 @media (max-width: 600px) {
-  .welcome-art {
-    font-size: clamp(3px, 1vw, 6px);
-    line-height: 1.05;
+  .welcome-art-desktop {
+    display: none;
+  }
+
+  .welcome-art-mobile {
+    display: block;
+    font-size: clamp(6.5px, 1.9vw, 11px);
+    line-height: 1.1;
   }
 
   #input-line {
