@@ -223,6 +223,32 @@ a {
 }
 
 @media (max-width: 600px) {
+  html,
+  body {
+    font-size: 16px;
+  }
+
+  #status-bar {
+    font-size: 13px;
+    padding: 4px 10px;
+  }
+
+  #terminal {
+    display: flex;
+    flex-direction: column;
+    height: calc(100dvh - 120px);
+    overflow: hidden;
+    padding: 12px;
+    padding-bottom: 42px;
+  }
+
+  #output {
+    flex: 1;
+    min-height: 0;
+    overflow-y: auto;
+    margin-top: 8px;
+  }
+
   .welcome-art-desktop {
     display: none;
   }
@@ -236,7 +262,9 @@ a {
 
   #input-line {
     flex-wrap: wrap;
+    flex-shrink: 0;
     gap: 6px;
+    padding-top: 8px;
   }
 
   #nameprompt {
@@ -247,7 +275,9 @@ a {
   #input {
     width: 100%;
     flex-grow: 0;
-    font-size: 16px;
+    font-size: 17px;
+    padding: 4px 2px;
+    border-bottom: 1px dashed rgba(255, 176, 0, 0.5);
   }
 
   .navbar {
