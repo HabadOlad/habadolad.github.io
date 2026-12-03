@@ -218,41 +218,34 @@ a {
 }
 
 @media (max-width: 600px) {
-  html,
-  body {
-    font-size: 16px;
+  .welcome-art {
+    font-size: clamp(3px, 1vw, 6px);
+    line-height: 1.05;
   }
 
-  #status-bar {
-    font-size: 14px;
-    padding: 4px 12px;
+  #input-line {
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+
+  #nameprompt {
+    width: 100%;
+    font-size: 15px;
   }
 
   #input {
+    width: 100%;
+    flex-grow: 0;
     font-size: 16px;
   }
 
-  #terminal {
-    height: calc(100dvh - 150px);
-    padding: 12px;
-    padding-bottom: 90px;
-  }
-
-  /* Make the wide ASCII art fit inside narrow screens */
-  .welcome-art {
-    transform: none;
-    font-size: clamp(5px, 1.6vw, 10px);
-    line-height: 1.1;
-  }
-
-  /* Keep navbar compact on small screens */
   .navbar {
-    font-size: 14px;
-    padding: 4px 0;
+    font-size: 12px;
+    padding: 6px 2px;
   }
 
   .navbar a {
-    margin: 0 6px;
+    margin: 0 4px;
     letter-spacing: 0;
   }
 }
