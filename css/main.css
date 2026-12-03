@@ -229,8 +229,9 @@ a {
 
   .welcome-art-mobile {
     display: block;
-    font-size: clamp(6.5px, 1.9vw, 11px);
-    line-height: 1.1;
+    font-family: monospace;
+    font-size: clamp(13px, 3.8vw, 18px);
+    line-height: 1.05;
   }
 
   #input-line {

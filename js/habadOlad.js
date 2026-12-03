@@ -72,9 +72,15 @@ document.addEventListener("DOMContentLoaded", () => {
 `}</pre><br />`;
 
     outputEl.innerHTML += `<pre class="welcome-art welcome-art-mobile">
-▖▖  ▌    ▌  ▄▖▜    ▌
-▙▌▀▌▛▌▀▌▛▌  ▌▌▐ ▀▌▛▌
-▌▌█▌▙▌█▌▙▌  ▙▌▐▖█▌▙▌</pre><br />`;
+▗▖ ▗▖ ▗▄▖ ▗▄▄▖  ▗▄▖ ▗▄▄▄ 
+▐▌ ▐▌▐▌ ▐▌▐▌ ▐▌▐▌ ▐▌▐▌  █
+▐▛▀▜▌▐▛▀▜▌▐▛▀▚▖▐▛▀▜▌▐▌  █
+▐▌ ▐▌▐▌ ▐▌▐▙▄▞▘▐▌ ▐▌▐▙▄▄▀
+
+     ▗▄▖ ▗▖    ▗▄▖ ▗▄▄▄  
+    ▐▌ ▐▌▐▌   ▐▌ ▐▌▐▌  █ 
+    ▐▌ ▐▌▐▌   ▐▛▀▜▌▐▌  █ 
+    ▝▚▄▞▘▐▙▄▄▖▐▌ ▐▌▐▙▄▄▀ </pre><br />`;
 
     outputEl.innerHTML += `<div>You stand before a glowing CRT monitor humming quietly in a dark room. On screen: a live portfolio session waiting for input.</div><br />`;
     outputEl.innerHTML += `<div>The screen blinks: <strong>[${new Date()}]</strong><br />`;
