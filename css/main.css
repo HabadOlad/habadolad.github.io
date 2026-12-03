@@ -234,18 +234,14 @@ a {
   }
 
   #terminal {
-    display: flex;
-    flex-direction: column;
+    display: block;
     height: calc(100dvh - 120px);
-    overflow: hidden;
+    overflow-y: auto;
     padding: 12px;
     padding-bottom: 42px;
   }
 
   #output {
-    flex: 1;
-    min-height: 0;
-    overflow-y: auto;
     margin-top: 8px;
   }
 

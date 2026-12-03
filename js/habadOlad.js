@@ -73,7 +73,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
     outputEl.innerHTML += `
   <div style="display: flex; justify-content: center;">
-    <pre class="welcome-art">${String.raw`
+    <pre class="welcome-art welcome-art-mobile">${String.raw`
  ▄ .▄ ▄▄▄· ▄▄▄▄·  ▄▄▄· ·▄▄▄▄      
 ██▪▐█▐█ ▀█ ▐█ ▀█▪▐█ ▀█ ██▪ ██     
 ██▀▐█▄█▀▀█ ▐█▀▀█▄▄█▀▀█ ▐█· ▐█▌    
