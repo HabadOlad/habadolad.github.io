@@ -41,6 +41,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
   if (inputEl && outputEl && nameprompt) {
     let playerName = "";
+    nameprompt.textContent = "Identify yourself sir/madam.... ";
 
     inputEl.addEventListener("keydown", function (event) {
       if (event.key === "Enter") {

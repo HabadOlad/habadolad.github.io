@@ -273,7 +273,6 @@ a {
     flex-grow: 0;
     font-size: 17px;
     padding: 4px 2px;
-    border-bottom: 1px dashed rgba(255, 176, 0, 0.5);
   }
 
   .navbar {
