@@ -43,6 +43,12 @@ document.addEventListener("DOMContentLoaded", () => {
     let playerName = "";
     nameprompt.textContent = "Identify yourself sir/madam.... ";
 
+    const terminalEl = document.getElementById("terminal");
+
+    terminalEl.addEventListener("click", function () {
+      inputEl.focus();
+    });
+
     inputEl.addEventListener("keydown", function (event) {
       if (event.key === "Enter") {
         let inputText = inputEl.value.trim();
