@@ -38,12 +38,11 @@ document.addEventListener("DOMContentLoaded", () => {
   const inputEl = document.getElementById("input");
   const outputEl = document.getElementById("output");
   const nameprompt = document.getElementById("nameprompt");
+  const terminalEl = document.getElementById("terminal");
 
-  if (inputEl && outputEl && nameprompt) {
+  if (inputEl && outputEl && nameprompt && terminalEl) {
     let playerName = "";
     nameprompt.textContent = "Identify yourself sir/madam.... ";
-
-    const terminalEl = document.getElementById("terminal");
 
     terminalEl.addEventListener("click", function () {
       inputEl.focus();
