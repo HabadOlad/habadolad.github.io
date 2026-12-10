@@ -115,7 +115,7 @@ body {
   transform: scale(0.75);
   font-size: clamp(8px, 1.5vw, 18px);
   max-width: 100%;
-  overflow-x: hidden;
+  overflow: hidden;
   white-space: pre;
 
   /* Explicit starting color */
