@@ -34,6 +34,14 @@ document.addEventListener("DOMContentLoaded", () => {
     outputEl.scrollTop = outputEl.scrollHeight; // Automatically scrolls terminal to the latest line
   }
 
+  function updateClock() {
+    const clockEl = document.getElementById("clock");
+    const now = new Date(); // 1. the current moment
+    const date = now.toLocaleDateString("en-GB"); // 2. "15/12/2026"
+    const time = now.toLocaleTimeString("en-GB"); // 3. "07:44:12"
+    clockEl.textContent = `${date} ${time}`; // 4. "15/12/2026 07:44:12"
+  }
+
   // --- 2. TERMINAL LOGIC (Only runs if elements exist) ---
   const inputEl = document.getElementById("input");
   const outputEl = document.getElementById("output");
@@ -93,8 +101,21 @@ document.addEventListener("DOMContentLoaded", () => {
   </div><br />`;
 
     outputEl.innerHTML += `<div>You stand before a glowing CRT monitor humming quietly in a dark room. On screen: a live portfolio session waiting for input.</div><br />`;
-    outputEl.innerHTML += `<div>The screen blinks: <strong>[${new Date()}]</strong><br />`;
+    outputEl.innerHTML += `<div>The screen blinks: <strong>[<span id="clock"></span>]</strong></div><br />`;
+
+    updateClock(); // run it once now, so the time shows straight away
+    setInterval(updateClock, 1000); // then run it again every 1000 ms (1 second)
+
     outputEl.innerHTML += `<div>The terminal hums, cursor blinking expectantly on the glass.What would you like to do?</div><br />`;
+    outputEl.innerHTML += `
+    <div class="exits">
+      Beside the keyboard lies a crumpled
+      <a href="/assets/cv/HabadOlad.pdf" target="_blank" rel="noopener">LEAFLET [CV]</a>.
+      Two cards are taped to the edge of the monitor:
+      <a href="https://github.com/HabadOlad" target="_blank" rel="noopener">[GITHUB]</a> and
+      <a href="https://www.linkedin.com/in/habad-olad/" target="_blank" rel="noopener">[LINKEDIN]</a>.
+      There is a small <a href="#" id="email-link">MAILBOX [EMAIL]</a> here.
+    </div><br />`;
   }
 });
 

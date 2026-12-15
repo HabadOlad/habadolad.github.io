@@ -293,3 +293,13 @@ a {
     letter-spacing: 0;
   }
 }
+
+.exits a {
+  color: #ffb000; /* amber all the time, so links stand out from the white text */
+  text-decoration: none; /* no underline */
+}
+
+.exits a:hover,
+.exits a:focus {
+  text-shadow: 0 0 6px #ffb000; /* on hover: a soft amber CRT glow */
+}
