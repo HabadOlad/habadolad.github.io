@@ -67,7 +67,7 @@ document.addEventListener("DOMContentLoaded", () => {
           inputEl.value = "";
 
           outputEl.innerHTML += `<div>You register as <strong>"${playerName}."</strong> The terminal hums in acknowledgment. Welcome to Habad Olad's corner of the net—watch your step, and do not overstay your welcome.</div><br />`;
-          outputEl.innerHTML += `<div>So ${playerName} type HELP, PORTFOLIO, BLOG , ABOUT, CONTACT....or PLAY </div><br />`;
+          outputEl.innerHTML += `<div>So ${playerName}, type HELP, PORTFOLIO, BLOG, ABOUT, CONTACT....or PLAY </div><br />`;
 
           nameprompt.innerHTML = "$> ";
         }
@@ -106,7 +106,7 @@ document.addEventListener("DOMContentLoaded", () => {
     updateClock(); // run it once now, so the time shows straight away
     setInterval(updateClock, 1000); // then run it again every 1000 ms (1 second)
 
-    outputEl.innerHTML += `<div>The terminal hums, cursor blinking expectantly on the glass.What would you like to do?</div><br />`;
+    outputEl.innerHTML += `<div>The terminal hums, cursor blinking expectantly on the glass. What would you like to do?</div><br />`;
     outputEl.innerHTML += `
     <div class="exits">
       Beside the keyboard lies a crumpled
