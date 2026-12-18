@@ -101,7 +101,7 @@ document.addEventListener("DOMContentLoaded", () => {
   </div><br />`;
 
     outputEl.innerHTML += `<div>You stand before a glowing CRT monitor humming quietly in a dark room. On screen: a live portfolio session waiting for input.</div><br />`;
-    outputEl.innerHTML += `<div>The screen blinks: <strong>[<span id="clock"></span>]</strong></div><br />`;
+    outputEl.innerHTML += `<div>The screen blinks: <strong>[<span id="clock" aria-live="off"></span>]</strong></div><br />`;
 
     updateClock(); // run it once now, so the time shows straight away
     setInterval(updateClock, 1000); // then run it again every 1000 ms (1 second)
