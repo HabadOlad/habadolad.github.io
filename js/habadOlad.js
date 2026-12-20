@@ -126,4 +126,5 @@ navigationBar.innerHTML = `
 <a href="../portfolio/">[2] Portfolio</a>
 <a href="../about/">[3] About</a>
 <a href="../contact/">[4] Contact</a>
+<a href="https://habadolad.com/the-eerie-estate/">[5] Play</a>
 `;
