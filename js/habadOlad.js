@@ -34,6 +34,13 @@ document.addEventListener("DOMContentLoaded", () => {
     outputEl.scrollTop = outputEl.scrollHeight; // Automatically scrolls terminal to the latest line
   }
 
+  function printLine(text) {
+    const line = document.createElement("div");
+    line.textContent = text;
+    outputEl.appendChild(line);
+    outputEl.scrollTop = outputEl.scrollHeight;
+  }
+
   function updateClock() {
     const clockEl = document.getElementById("clock");
     const now = new Date(); // 1. the current moment
