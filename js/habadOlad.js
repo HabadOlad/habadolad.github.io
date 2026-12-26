@@ -121,7 +121,7 @@ document.addEventListener("DOMContentLoaded", () => {
       Two cards are taped to the edge of the monitor:
       <a href="https://github.com/HabadOlad" target="_blank" rel="noopener">[GITHUB]</a> and
       <a href="https://www.linkedin.com/in/habad-olad/" target="_blank" rel="noopener">[LINKEDIN]</a>.
-      There is a small <a href="href="mailto:habadolad@outlook.com"" id="email-link">MAILBOX [EMAIL]</a> here.
+      There is a small <a href="mailto:habadolad@outlook.com" id="email-link">MAILBOX [EMAIL]</a> here.
     </div><br />`;
   }
 });
