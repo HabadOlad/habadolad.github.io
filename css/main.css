@@ -124,28 +124,6 @@ body {
   /* Stronger glow that overrides #terminal's white text-shadow */
   text-shadow: 0 0 2px currentColor,
     0 0 6px color-mix(in srgb, currentColor 70%, transparent);
-
-  /* 6s duration temporarily so you can immediately verify it works */
-  animation: crt-color-shift 15s infinite ease-in-out;
-}
-
-@keyframes crt-color-shift {
-  0%,
-  100% {
-    color: #ffb000; /* Classic Amber */
-  }
-  20% {
-    color: #e0e8f0; /* Cool P4 White/Blueish Phosphor */
-  }
-  40% {
-    color: #14f53c; /* Classic P1 Terminal Green */
-  }
-  60% {
-    color: #94b4e8; /* IBM / Soft Ice Blue */
-  }
-  80% {
-    color: #ffff00; /* High-Intensity Yellow */
-  }
 }
 
 h1 {
