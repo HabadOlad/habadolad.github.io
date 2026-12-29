@@ -253,7 +253,8 @@ a {
   }
 
   .welcome-art-desktop {
-    display: none;
+    transform: none;
+    font-size: clamp(16px, 2.5vw, 44px);
   }
 
   .welcome-art-mobile {

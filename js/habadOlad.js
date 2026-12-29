@@ -24,7 +24,7 @@ document.addEventListener("DOMContentLoaded", () => {
         break;
       default:
         locationBar.innerHTML =
-          "LOCATION: HOME... GREETINGS! YOU'VE STUMBLED UPON THE MOST DOPE WEBSITE ON THE NET!";
+          "LOCATION: BRIDGE... YOU ARE ABOARD. PLEASE KEEP YOUR LIMBS INSIDE THE WEBSITE!";
         break;
     }
   }
@@ -74,7 +74,7 @@ document.addEventListener("DOMContentLoaded", () => {
           playerName = inputText;
           inputEl.value = "";
 
-          outputEl.innerHTML += `<div>You register as <strong>"${playerName}."</strong> The terminal hums in acknowledgment. Welcome to Habad Olad's corner of the net—watch your step, and do not overstay your welcome.</div><br />`;
+          outputEl.innerHTML += `<div>You register as <strong>"${playerName}."</strong> The terminal hums in acknowledgment. Welcome to Habad Olad's corner of the net—Watch your step. The cables on the floor are, for the most part, decorative."</div><br />`;
           outputEl.innerHTML += `<div>So ${playerName}, type HELP, PORTFOLIO, BLOG, ABOUT, CONTACT....or PLAY </div><br />`;
 
           nameprompt.innerHTML = "$> ";
@@ -83,15 +83,14 @@ document.addEventListener("DOMContentLoaded", () => {
     });
 
     // Initial output setup
-    outputEl.innerHTML += `<pre class="welcome-art welcome-art-desktop">${`   
-░██     ░██            ░██                          ░██      ░██████   ░██                   ░██ 
-░██     ░██            ░██                          ░██     ░██   ░██  ░██                   ░██ 
-░██     ░██  ░██████   ░████████   ░██████    ░████████    ░██     ░██ ░██  ░██████    ░████████ 
-░██████████       ░██  ░██    ░██       ░██  ░██    ░██    ░██     ░██ ░██       ░██  ░██    ░██ 
-░██     ░██  ░███████  ░██    ░██  ░███████  ░██    ░██    ░██     ░██ ░██  ░███████  ░██    ░██ 
-░██     ░██ ░██   ░██  ░███   ░██ ░██   ░██  ░██   ░███     ░██   ░██  ░██ ░██   ░██  ░██   ░███ 
-░██     ░██  ░█████░██ ░██░█████   ░█████░██  ░█████░██      ░██████   ░██  ░█████░██  ░█████░██ 
-`}</pre><br />`;
+    outputEl.innerHTML += `<pre class="welcome-art welcome-art-desktop">${String.raw`
+                                                                                                  
+    ░░▒█▐████ ░░▒██████ ░░▒████▄  ░░▒██████ ░░▒████▄        ░░▒██████▄ ░░▒█▌      ░░▒██████ ░░▒████▄  
+    ░▒▒█▐████ ░▒▒██▌███ ░▒▒█▌███▌ ░▒▒██▌███ ░▒▒█▀████       ░▒▒██▌████ ░▒▒█▌      ░▒▒██▌███ ░▒▒█▀████ 
+    ░▒███████ ░▒███▌███ ░▒██▌██▀  ░▒███▌███ ░▒██ ▐███▌      ░▒███▌████ ░▒██▌      ░▒███▌███ ░▒██ ▐███▌
+    ▒▒██▐████ ▒▒███████ ▒▒█████▄  ▒▒███████ ▒▒██ ▐███▌      ▒▒███▌████ ▒▒██▌▄▄▄▄  ▒▒███████ ▒▒██ ▐███▌
+    ▒███▐████ ▒████▌███ ▒███▌███▌ ▒████▌███ ▒███▄████       ▒████▌████ ▒███▌▀███▌ ▒████▌███ ▒███▄████ 
+    ████▐████ █████▌███ ███████▀  █████▌███ ███████▀        ▀████████▀ █████████▌ █████▌███ ███████▀  `}</pre><br />`;
 
     outputEl.innerHTML += `
   <div style="display: flex; justify-content: center;">
