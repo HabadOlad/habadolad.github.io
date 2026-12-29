@@ -58,6 +58,7 @@ document.addEventListener("DOMContentLoaded", () => {
   if (inputEl && outputEl && nameprompt && terminalEl) {
     let playerName = "";
     nameprompt.textContent = "Identify yourself sir/madam.... ";
+    inputEl.focus({ preventScroll: true });
 
     terminalEl.addEventListener("click", function () {
       inputEl.focus();
