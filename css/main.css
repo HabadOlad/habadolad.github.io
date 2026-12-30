@@ -231,8 +231,7 @@ a {
   }
 
   .welcome-art-desktop {
-    transform: none;
-    font-size: clamp(16px, 2.5vw, 44px);
+    display: none;
   }
 
   .welcome-art-mobile {
